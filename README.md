@@ -15,7 +15,7 @@ Este repositorio reúne un piloto metodológico de cara a mi proyecto de tesis s
 * `relacion_tsm_lluvia_impacto.html`: Cruce interactivo TSM–precipitación–impacto en veranos (ene–abr).
 * `piloto_tsm_lluvia_impacto.png`: Figura estática de síntesis.
 
-## Principales hallazgos del piloto
+## Principal hallazgo
 ![Síntesis TSM, precipitación e impacto humano en veranos 2003–2025](piloto_tsm_lluvia_impacto.png)
 
 1. **La lluvia actúa como detonante directo:** En los veranos 2003–2025, la precipitación mensual correlaciona significativamente con los indicadores de daño (`tau = 0.273, p = 0.0002` en personas afectadas; `tau = 0.279, p = 0.0003` en red vial).
