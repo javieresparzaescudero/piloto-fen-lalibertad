@@ -6,7 +6,7 @@
 [Abrir notebook en Google Colab](https://colab.research.google.com/github/javieresparzaescudero/piloto-fen-lalibertad/blob/main/notebook_analisis_lalibertad.ipynb) | [Carpeta de datos en Google Drive](https://drive.google.com/drive/folders/1zjmtOe0crnI9E6kSsdPGGyxp6k0KNTQR)
 
 ## Propósito
-Este repositorio reúne un piloto metodológico de cara a mi proyecto de tesis sobre los impactos de El Niño en La Libertad. El flujo cruza variables climáticas (anomalía mensual de TSM en Niño 1+2 y precipitación de ERA5-Land) con la base depurada de emergencias SINPAD (2003–2025), contrastando **El Niño Costero 2017** y el **Ciclón Yaku 2023** antes de integrar los episodios de **1982–83** y **1997–98** desde DesInventar y compendios históricos.
+Este es un piloto metodológico de mi proyecto de tesis sobre los impactos de El Niño en La Libertad. El flujo cruza variables climáticas (anomalía mensual de TSM en Niño 1+2 y precipitación de ERA5-Land) con la base depurada de emergencias SINPAD (2003–2025), contrastando **El Niño Costero 2017** y el **Ciclón Yaku 2023** antes de integrar los episodios de **1982–83** y **1997–98** desde DesInventar y compendios históricos.
 
 ## Contenido del repositorio
 * `notebook_analisis_lalibertad.ipynb`: Flujo reproducible en Python (`pandas`, `geopandas`, `folium`, `plotly`, `matplotlib` y `scipy`). Descarga automáticamente los insumos desde Drive sin requerir configuración adicional.
