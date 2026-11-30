@@ -22,3 +22,8 @@ Este es un piloto metodológico de mi proyecto de tesis sobre los impactos de El
 1. **La lluvia actúa como detonante directo:** En los veranos 2003–2025, la precipitación mensual correlaciona significativamente con los indicadores de daño (`tau = 0.273, p = 0.0002` en personas afectadas; `tau = 0.279, p = 0.0003` en red vial).
 2. **La TSM Niño 1+2 opera por umbral:** No presenta correlación lineal significativa a escala mensual departamental (`p > 0.05`), pero los impactos críticos (marzo 2017 y marzo 2023) se disparan cuando coinciden **TSM > +1.3 °C y lluvia > 320 mm**.
 3. **Siguiente paso para la tesis:** Promediar la lluvia sobre toda La Libertad mezcla costa árida con sierra lluviosa (en el análisis diario previo sobre Trujillo 2017 con `PISCOp_d` y `NOAA OISST`, el acoplamiento alcanzó `r = 0.582, p < 0.001`). En la siguiente etapa se separarán provincias costeras y andinas a escala diaria, sumando 1982–83 y 1997–98.
+
+## Registro de uso de IA
+Las secciones de código asistidas por IA están señalizadas directamente. En concreto, utilicé herramientas de IA generativa para:
+- Estructurar la lectura directa de la tabla ASCII de anomalías TSM Niño 1+2 desde NOAA CPC y la reducción espacial mensual de ERA5-Land en Google Earth Engine (validado verificando que los máximos coincidieran con marzo de 2017 y marzo de 2023).
+- Configurar las capas alternables, el *tooltip* comparativo y la leyenda HTML en Folium, así como las anotaciones en Plotly y Matplotlib (revisado comprobando la correspondencia entre UBIGEOs, nombres distritales y cifras de SINPAD).
