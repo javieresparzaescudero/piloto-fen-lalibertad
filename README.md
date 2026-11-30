@@ -10,13 +10,14 @@ Este repositorio reúne un piloto metodológico de cara a mi proyecto de tesis s
 
 ## Contenido del repositorio
 * `notebook_analisis_lalibertad.ipynb`: Flujo reproducible en Python (`pandas`, `geopandas`, `folium`, `plotly`, `matplotlib` y `scipy`). Descarga automáticamente los insumos desde Drive sin requerir configuración adicional.
-* `mapa_fen_2017_2023.html`: Mapa coroplético distrital en Folium comparando población afectada en 2017 y 2023.
-* `series_clima_impacto.html`: Series mensuales sincronizadas (2003–2025) en Plotly.
-* `relacion_tsm_lluvia_impacto.html`: Cruce interactivo TSM–precipitación–impacto en veranos (ene–abr).
-* `piloto_tsm_lluvia_impacto.png`: Figura estática de síntesis.
+* `productos_presentacion/`: Salidas generadas por el notebook:
+  * `mapa_fen_2017_2023.html`: Mapa coroplético distrital en Folium comparando población afectada en 2017 y 2023.
+  * `series_clima_impacto.html`: Series mensuales sincronizadas (2003–2025) en Plotly.
+  * `relacion_tsm_lluvia_impacto.html`: Cruce interactivo TSM–precipitación–impacto en veranos (ene–abr).
+  * `piloto_tsm_lluvia_impacto.png`: Figura estática de síntesis.
 
-## Principal hallazgo
-![Síntesis TSM, precipitación e impacto humano en veranos 2003–2025](piloto_tsm_lluvia_impacto.png)
+## Principales hallazgos del piloto
+![Síntesis TSM, precipitación e impacto humano en veranos 2003–2025](productos_presentacion/piloto_tsm_lluvia_impacto.png)
 
 1. **La lluvia actúa como detonante directo:** En los veranos 2003–2025, la precipitación mensual correlaciona significativamente con los indicadores de daño (`tau = 0.273, p = 0.0002` en personas afectadas; `tau = 0.279, p = 0.0003` en red vial).
 2. **La TSM Niño 1+2 opera por umbral:** No presenta correlación lineal significativa a escala mensual departamental (`p > 0.05`), pero los impactos críticos (marzo 2017 y marzo 2023) se disparan cuando coinciden **TSM > +1.3 °C y lluvia > 320 mm**.
